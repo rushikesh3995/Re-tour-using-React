@@ -18,6 +18,7 @@ function App(){
      <NavBar/>
     
       <Routes>
+         <Route basename="/Re-tour-using-React/"/>
 
           <Route path="/Storolist" element={<Storolist/>}/>
           

@@ -2,6 +2,7 @@
   "name": "pro1",
   "private": true,
   "version": "0.0.0",
+  "homepage": "https://github.com/rushikesh3995/Re-tour-using-React",
   "type": "module",
   "scripts": {
     "dev": "vite",
